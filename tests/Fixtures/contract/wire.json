@@ -1,0 +1,264 @@
+{
+    "flow": {
+        "title": "Profile setup",
+        "percentage": 50,
+        "next_step": {
+            "key": "take-the-tour",
+            "title": "Take the tour",
+            "cta": null,
+            "action": null,
+            "is_completed": false,
+            "is_optional": true,
+            "meta": [],
+            "group": null
+        },
+        "current_step": {
+            "key": "take-the-tour",
+            "title": "Take the tour",
+            "cta": null,
+            "action": null,
+            "is_completed": false,
+            "is_optional": true,
+            "meta": [],
+            "group": null
+        },
+        "is_completed": false,
+        "steps": [
+            {
+                "key": "add-a-card",
+                "title": "Add a card",
+                "cta": null,
+                "action": null,
+                "is_completed": true,
+                "is_optional": false,
+                "meta": [
+                    "stripe"
+                ],
+                "group": "billing"
+            },
+            {
+                "key": "take-the-tour",
+                "title": "Take the tour",
+                "cta": null,
+                "action": null,
+                "is_completed": false,
+                "is_optional": true,
+                "meta": [],
+                "group": null
+            },
+            {
+                "key": "photo",
+                "title": "Upload a photo",
+                "cta": "Upload now",
+                "action": "/profile/photo",
+                "is_completed": true,
+                "is_optional": false,
+                "meta": {
+                    "icon": "camera",
+                    "weight": 2
+                },
+                "group": "profile"
+            },
+            {
+                "key": "verify-your-e-mail",
+                "title": "Verify your e-mail",
+                "cta": null,
+                "action": null,
+                "is_completed": false,
+                "is_optional": false,
+                "meta": [],
+                "group": "profile"
+            }
+        ]
+    },
+    "sections": [
+        {
+            "key": "billing",
+            "title": "billing",
+            "percentage": 100,
+            "is_completed": true,
+            "steps": [
+                {
+                    "key": "add-a-card",
+                    "title": "Add a card",
+                    "cta": null,
+                    "action": null,
+                    "is_completed": true,
+                    "is_optional": false,
+                    "meta": [
+                        "stripe"
+                    ],
+                    "group": "billing"
+                }
+            ]
+        },
+        {
+            "key": "general",
+            "title": "general",
+            "percentage": 0,
+            "is_completed": true,
+            "steps": [
+                {
+                    "key": "take-the-tour",
+                    "title": "Take the tour",
+                    "cta": null,
+                    "action": null,
+                    "is_completed": false,
+                    "is_optional": true,
+                    "meta": [],
+                    "group": null
+                }
+            ]
+        },
+        {
+            "key": "profile",
+            "title": "profile",
+            "percentage": 50,
+            "is_completed": false,
+            "steps": [
+                {
+                    "key": "photo",
+                    "title": "Upload a photo",
+                    "cta": "Upload now",
+                    "action": "/profile/photo",
+                    "is_completed": true,
+                    "is_optional": false,
+                    "meta": {
+                        "icon": "camera",
+                        "weight": 2
+                    },
+                    "group": "profile"
+                },
+                {
+                    "key": "verify-your-e-mail",
+                    "title": "Verify your e-mail",
+                    "cta": null,
+                    "action": null,
+                    "is_completed": false,
+                    "is_optional": false,
+                    "meta": [],
+                    "group": "profile"
+                }
+            ]
+        }
+    ],
+    "progress": {
+        "count": 4,
+        "completed_count": 2,
+        "position": 3,
+        "current_step_index": 1,
+        "percentage": 50,
+        "required_percentage": 66.67,
+        "is_started": true,
+        "is_completed": false
+    },
+    "thirds": {
+        "percentage": 66.67,
+        "required_percentage": 66.67
+    },
+    "completed_flow": {
+        "title": "Done",
+        "percentage": 50,
+        "next_step": {
+            "key": "two",
+            "title": "Two",
+            "cta": null,
+            "action": null,
+            "is_completed": false,
+            "is_optional": true,
+            "meta": [],
+            "group": null
+        },
+        "current_step": {
+            "key": "two",
+            "title": "Two",
+            "cta": null,
+            "action": null,
+            "is_completed": false,
+            "is_optional": true,
+            "meta": [],
+            "group": null
+        },
+        "is_completed": true,
+        "steps": [
+            {
+                "key": "one",
+                "title": "One",
+                "cta": null,
+                "action": null,
+                "is_completed": true,
+                "is_optional": false,
+                "meta": [],
+                "group": null
+            },
+            {
+                "key": "two",
+                "title": "Two",
+                "cta": null,
+                "action": null,
+                "is_completed": false,
+                "is_optional": true,
+                "meta": [],
+                "group": null
+            }
+        ]
+    },
+    "empty_flow": {
+        "title": null,
+        "percentage": 100,
+        "next_step": null,
+        "current_step": null,
+        "is_completed": true,
+        "steps": []
+    },
+    "step": {
+        "key": "my-title",
+        "title": "My Title",
+        "cta": "Complete Profile",
+        "action": "complete-profile",
+        "is_completed": true,
+        "is_optional": false,
+        "meta": {
+            "test": "yes"
+        },
+        "group": null
+    },
+    "keys": [
+        {
+            "title": "Upload A Photo",
+            "key": "upload-a-photo"
+        },
+        {
+            "title": "Add a bio",
+            "key": "add-a-bio"
+        },
+        {
+            "title": "Nahrajte profilovú fotku",
+            "key": "nahrajte-profilovu-fotku"
+        },
+        {
+            "title": "Účet & nastavenia",
+            "key": "ucet-nastavenia"
+        },
+        {
+            "title": "Step #1: verify e-mail!",
+            "key": "step-1-verify-e-mail"
+        },
+        {
+            "title": "foo@bar_baz",
+            "key": "foo-at-bar-baz"
+        },
+        {
+            "title": "  Spaces   around  ",
+            "key": "spaces-around"
+        },
+        {
+            "title": "Straße – Größe",
+            "key": "strasse-grosse"
+        },
+        {
+            "title": "",
+            "key": ""
+        }
+    ]
+}
